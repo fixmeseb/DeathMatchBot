@@ -125,12 +125,6 @@
     "Description": "someone who commits many mass murders.",
     "Link": "https://www.dictionary.com/browse/mass-murdering"
   },
-  "millenial": {
-    "Name": "millenial",
-    "Tagline": "millenial ",
-    "Description": "a person born in the 1980s or 1990s, especially in the U.S.; a member of Generation Y.",
-    "Link": "https://www.dictionary.com/browse/millenial"
-  },
   "murderous": {
     "Name": "murderous",
     "Tagline": "murderous ",
@@ -196,11 +190,5 @@
     "Tagline": "zealous ",
     "Description": "full of, characterized by, or due to zeal; ardently active, devoted, or diligent.",
     "Link": "https://www.dictionary.com/browse/zealous"
-  },
-  "zoomer": {
-    "Name": "zoomer",
-    "Tagline": "zoomer ",
-    "Description": "Zoomer is a nickname referring to members of Generation Z, those born in the late 90s and early 2000s. Its use is particularly popular as a contrast to baby boomer or boomer, but before Gen Z was established, zoomer was used to refer to especially active baby boomers.",
-    "Link": "https://www.dictionary.com/browse/zoomer"
   }
 }

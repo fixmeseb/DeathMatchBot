@@ -107,11 +107,9 @@ async def powerUp(interaction: discord.Interaction, recipient: Optional[str] = N
     description="Get a photo of Abraham Lincoln!",
 )
 async def lincoln(interaction: discord.Interaction):
-    global numberOfLincolnPics
     randomNum = random.randint(1,15)
     picturePath = "lincoln" + str(randomNum)
                 
-    numberOfLincolnPics+=1
     if os.path.exists("Pictures\\Lincoln\\" + picturePath + ".png"):
         await interaction.response.send_message(file=discord.File("Pictures\\Lincoln\\" + picturePath + ".png"))
     else:
@@ -220,15 +218,107 @@ async def ranked(interaction: discord.Interaction):
             print(f"Completing Game with {len(data)} people remaining.")
             with open(f"Current Brackets\\{serverID}_bracket.json", "w", encoding='utf-8') as json_file:
                 json.dump(data, json_file, indent=2, ensure_ascii=False)
-            
+
+@tree.command(
+    name="custom",
+    description="Launches a custom match.",
+)
+@discord.app_commands.checks.has_permissions(administrator=True)
+async def custom(interaction: discord.Interaction, bracket: str):
+    print("Launching a custom match!")
+    numberOfMatches = 1
+    serverID = interaction.guild.id
+    print(f"HDM Time in {interaction.guild.id}!")
+    data = None
+    if os.path.exists(f"{bracket}.json"):
+        with open(f"{bracket}.json", "r", encoding='utf-8') as f:
+            data = json.load(f)
+    else:
+        with open("people.json", "r", encoding='utf-8') as f:
+            data = json.load(f)
+    if data:
+        if len(data) >= numberOfMatches*2:
+            print(f"\tNumber of matches is good.")
+        else:
+            print(f"\tDecreasing number of matches.")
+            numberOfMatches = round(len(data)/2)
+        print(f"Generating fighters for {numberOfMatches} matches:")
+        matches = []
+        print(f"Starting with {len(data)} people in bracket")
+        #print(f"Keys at start: {list(data.keys())}")
+        for i in range(numberOfMatches):
+            print(f"\n=== Creating match {i + 1} ===")
+            fighters = []
+            for j in range(2):
+                print(f"Before selection: {len(data)} people available")
+                current_fighter = generatePerson(data)
+                if current_fighter.key in data:
+                    print(f"\tFound {current_fighter.key} in data, removing...")
+                    data.pop(current_fighter.key, None)
+                fighters.append(current_fighter)
+                print(f"\t{current_fighter.name} was chosen!")
+            match = generateContest(fighters)
+            matches.append(match)
+        
+        print(f"Ending with {len(data)} people in bracket")
+        server = client.get_guild(889564564365127751)
+
+        validServers = {
+            620964009247768586: [1466213635004301372, 1466212235897475194],
+            889564564365127751: [1466213635004301372, 1466212235897475194],
+            1173402242989166702: [1466213379051094183, 1466213354308894895]
+        }
+        poll_channel = server.get_channel(validServers[serverID][0])
+        info_channel = server.get_channel(validServers[serverID][1])
+        
+        for match in matches:
+            match_string = ""
+            fighter_strings = []
+            for fighter in match.fighters:
+                person_embed = createPersonEmbed(fighter)
+                person_embed.add_field(name="Return to Match", value=f"{poll_channel.jump_url}", inline=False)
+                fighter.info_id = await info_channel.send(embed=person_embed)
+                fighter_string = f"[{fighter.name}]({fighter.info_id.jump_url})"
+                if fighter.adjective != None:
+                    adjective_embed = createAdjectiveEmbed(fighter.adjective)
+                    adjective_embed.add_field(name="Return to Match", value=f"{poll_channel.jump_url}", inline=False)
+                    fighter.adjective.info_id = await info_channel.send(embed=adjective_embed)
+                    fighter_string = f"[{fighter.adjective.tagline}]({fighter.adjective.info_id.jump_url}){fighter_string}"
+                if fighter.weapon != None:
+                    weapon_embed = createWeaponEmbed(fighter.weapon)
+                    weapon_embed.add_field(name="Return to Match", value=f"{poll_channel.jump_url}", inline=False)
+                    fighter.weapon.info_id = await info_channel.send(embed=weapon_embed)
+                    fighter_string = f"{fighter_string} with [{fighter.weapon.tagline}]({fighter.weapon.info_id.jump_url})"
+                fighter_strings.append(fighter_string)
+            match_embed = createCompetitionEmbed(match)
+            match_embed.add_field(name="Return to Match", value=f"{poll_channel.jump_url}", inline=False)
+            match.info_id = await info_channel.send(embed=match_embed)
+            match_string = f"{fighter_strings[0]} versus {fighter_strings[1]} in [{match.tagline}]({match.info_id.jump_url})"
+            if match.place != None:
+                place_embed = createPlaceEmbed(match.place)
+                place_embed.add_field(name="Return to Match", value=f"{poll_channel.jump_url}", inline=False)
+                match.place.info_id = await info_channel.send(embed=place_embed)
+                match_string = f"{match_string}[{match.place.tagline}]({match.place.info_id.jump_url})"
+            match_string = f"{match_string}!"
+            embed = discord.Embed(title=f"Today's Match:", description=f"{match_string[0]+match_string[1].upper()+match_string[2:]}", color=0xFF9900)
+            match_id = await poll_channel.send(embed=embed)
+            for fighter in match.fighters:
+                emoji = client.get_emoji(fighter.emoji_id)
+                await match_id.add_reaction(emoji)
+            print("Completed match.")
+        
+        print(f"Completing Game with {len(data)} people remaining.")
+        with open(f"{bracket}.json", "w", encoding='utf-8') as json_file:
+            json.dump(data, json_file, indent=2, ensure_ascii=False)
+        
 @client.event
 async def on_ready():
     print(f'Logged in as {client.user}')
-    print(f"Guild object: {discord.Object(GUILD_ID)}")
+    print(f"Guild object: {discord.Object(620964009247768586)}")
         
     # Try syncing
     try:
-        synced = await tree.sync()
+        synced = await tree.sync(guild=discord.Object(620964009247768586))
         print(f"Synced {len(synced)} command(s)")
         for cmd in synced:
             print(f"  - {cmd.name}")

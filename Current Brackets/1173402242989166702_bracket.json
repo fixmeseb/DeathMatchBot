@@ -55,13 +55,6 @@
     "Link": "https://en.wikipedia.org/wiki/Alan_Moore",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/Alan_Moore_%282%29.jpg/960px-Alan_Moore_%282%29.jpg"
   },
-  "alan_turing": {
-    "Name": "Alan Turing",
-    "Emoji_ID": 558662670090371072,
-    "Description": "Alan Mathison Turing (; 23 June 1912 – 7 June 1954) was an English mathematician, computer scientist, logician, cryptanalyst, philosopher and theoretical biologist. He was highly influential in the development of theoretical computer science, providing a formalisation of the concepts of algorithm and computation with the Turing machine, which can be considered a model of a general-purpose computer. Turing is widely considered to be the father of theoretical computer science.",
-    "Link": "https://en.wikipedia.org/wiki/Alan_Turing",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Alan_turing_header.jpg"
-  },
   "albert_einstein": {
     "Name": "Albert Einstein",
     "Emoji_ID": 558662670832631838,
@@ -118,13 +111,6 @@
     "Link": "https://en.wikipedia.org/wiki/Alexios_I_Komnenos",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Alexios_I_Komnenos.jpg"
   },
-  "alfred_hitchcock": {
-    "Name": "Alfred Hitchcock",
-    "Emoji_ID": 558662670287634432,
-    "Description": "Sir Alfred Joseph Hitchcock (13 August 1899 – 29 April 1980) was an English filmmaker. He is widely regarded as one of the greatest and most influential figures in the history of cinema. In a career spanning six decades, he directed over 50 feature films, many of which are still widely watched and studied today. Known as the \"Master of Suspense\", Hitchcock became as well known as any of his actors thanks to his many interviews, his cameo appearances in most of his films, and his hosting and producing the television anthology Alfred Hitchcock Presents (1955–65). Among other accolades, his films garnered 46 Academy Award nominations, including six wins, although he never won the award for Best Director, despite five nominations.",
-    "Link": "https://en.wikipedia.org/wiki/Alfred_Hitchcock",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/9/94/Hitchcock%2C_Alfred_02.jpg"
-  },
   "amelia_earhart": {
     "Name": "Amelia Earhart",
     "Emoji_ID": 558662670903934976,
@@ -147,7 +133,7 @@
     "Image": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e6/Andrew_Johnson_photo_portrait_head_and_shoulders%2C_c1870-1880-Edit1.jpg/960px-Andrew_Johnson_photo_portrait_head_and_shoulders%2C_c1870-1880-Edit1.jpg"
   },
   "andre_the_giant": {
-    "Name": "AndrÃ© the Giant",
+    "Name": "André the Giant",
     "Emoji_ID": 1170204576062898268,
     "Description": "André René Roussimoff (French: [ɑ̃dʁe ʁəne ʁusimɔf]; 19 May 1946 – 28 January 1993), better known by his ring name André the Giant, was a French professional wrestler and actor. Dubbed 'the Eighth Wonder of the World', Roussimoff was known for his great size, which was a result of gigantism caused by excess human growth hormone.",
     "Link": "https://en.wikipedia.org/wiki/Andr%C3%A9_the_Giant",
@@ -159,13 +145,6 @@
     "Description": "Annelies Marie Frank (12 June 1929 – c. February or March 1945) was a German-born Jewish diarist and Holocaust victim. She gained worldwide fame posthumously for keeping a diary documenting her life in hiding during the German occupation of the Netherlands. In the diary, she regularly described her family's everyday life in their hiding place in an Amsterdam attic from 1942 until their arrest in 1944.",
     "Link": "https://en.wikipedia.org/wiki/Anne_Frank",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6b/Anne_Frank_passport_photo%2C_May_1942_%28cropped%29.jpg/960px-Anne_Frank_passport_photo%2C_May_1942_%28cropped%29.jpg"
-  },
-  "anthony_russo": {
-    "Name": "Anthony Russo",
-    "Emoji_ID": 1170204578130690138,
-    "Description": "Anthony J. Russo (born February 3, 1970) and Joseph Vincent Russo (born July 18, 1971), collectively known as the Russo brothers (/ˈruːsoʊ/ ROO-soh), are American filmmakers. They are best known for directing four films in the Marvel Cinematic Universe (MCU): Captain America: The Winter Soldier (2014), Captain America: Civil War (2016), Avengers: Infinity War (2018), and Avengers: Endgame (2019). The pair are the third-highest-grossing directors of all time and their film Endgame grossed over $2.798 billion worldwide, briefly becoming the highest-grossing film of all time.",
-    "Link": "https://en.wikipedia.org/wiki/Russo_brothers",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Joe_Russo_%26_Anthony_Russo_by_Gage_Skidmore.jpg/2560px-Joe_Russo_%26_Anthony_Russo_by_Gage_Skidmore.jpg"
   },
   "antonio_stradivari": {
     "Name": "Antonio Stradivari",
@@ -300,13 +279,6 @@
     "Link": "https://en.wikipedia.org/wiki/Benedict_Cumberbatch",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/Benedict_Cumberbatch-67555.jpg/960px-Benedict_Cumberbatch-67555.jpg"
   },
-  "benito_mussolini": {
-    "Name": "Benito Mussolini",
-    "Emoji_ID": 559703762776883220,
-    "Description": "Benito Amilcare Andrea Mussolini (29 July 1883 – 28 April 1945) was an Italian politician, journalist and dictator who was the Prime Minister of Italy, which lasted from the March on Rome in 1922 until his overthrow in 1943. He founded the National Fascist Party (PNF) after adopting the title Duce (\"leader\") of Italian fascism. Mussolini first organized the Fasci Italiani di Combattimento (lit. 'Italian Fasces of Combat') in 1919, which evolved into the PNF that established a totalitarian dictatorship. As the founder of fascism, Mussolini was a key inspiration and contributor to the rise of similar movements across Europe during the interwar period.",
-    "Link": "https://en.wikipedia.org/wiki/Benito_Mussolini",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Mussolini_mezzobusto.jpg"
-  },
   "benjamin_franklin": {
     "Name": "Benjamin Franklin",
     "Emoji_ID": 558662670224457732,
@@ -348,13 +320,6 @@
     "Description": "William Jefferson  Clinton (né Blythe III; born August 19, 1946) is an American politician and lawyer  who served as the 42nd president of the United States from 1993 to 2001. A member of the Democratic Party, he previously served as the attorney general of Arkansas from 1977 to 1979 and as the governor of Arkansas from 1979 to 1981, and again from 1983 to 1992. His centrist \"Third Way\" political philosophy became known as Clintonism, which dominated his presidency and the succeeding decades of Democratic Party history.",
     "Link": "https://en.wikipedia.org/wiki/Bill_Clinton",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/Bill_Clinton.jpg/960px-Bill_Clinton.jpg"
-  },
-  "bill_cosby": {
-    "Name": "Bill Cosby",
-    "Emoji_ID": 810611985834049596,
-    "Description": "William Henry Cosby Jr. ( KOZ-bee; born July 12, 1937) is an American former comedian, actor, and media personality. Often deemed a trailblazer for African Americans in the entertainment industry, Cosby was a film, television, and stand-up comedy star, with his longest-running live-action role being that of Cliff Huxtable in the sitcom The Cosby Show (1984–1992). He also released several stand-up comedy albums and was a popular spokesperson in advertising for decades. Cosby was well known in the United States for his fatherly image and gained a reputation as \"America's Dad\". ",
-    "Link": "https://en.wikipedia.org/wiki/Bill_Cosby",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/The_World_Affairs_Council_and_Girard_College_present_Bill_Cosby_%286343666943%29_%28cropped_to_Cosby%29.jpg/960px-The_World_Affairs_Council_and_Girard_College_present_Bill_Cosby_%286343666943%29_%28cropped_to_Cosby%29.jpg"
   },
   "bill_gates": {
     "Name": "Bill Gates",
@@ -405,13 +370,6 @@
     "Link": "https://en.wikipedia.org/wiki/Bob_Ross",
     "Image": "https://upload.wikimedia.org/wikipedia/en/7/70/Bob_at_Easel.jpg"
   },
-  "bob_woodward": {
-    "Name": "Bob Woodward",
-    "Emoji_ID": 1170181889613627402,
-    "Description": "Robert Upshur Woodward (born March 26, 1943) is an American investigative journalist. He started working for The Washington Post as a reporter in 1971 and now holds the honorific title of associate editor there, though the Post no longer employs him.",
-    "Link": "https://en.wikipedia.org/wiki/Bob_Woodward",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/Bob_Woodward_Oct23_%2853297480588%29.jpg/960px-Bob_Woodward_Oct23_%2853297480588%29.jpg"
-  },
   "bon_scott": {
     "Name": "Bon Scott",
     "Emoji_ID": 558662670534836225,
@@ -446,13 +404,6 @@
     "Description": "Brady John Haran  (born 18 June 1976) is an Australian-British independent filmmaker and video journalist who produces educational videos and documentary films for his YouTube channels, the most notable being Periodic Videos and Numberphile. Haran is also the co-host of the Hello Internet podcast along with fellow educational YouTuber CGP Grey. On 22 August 2017, Haran launched his second podcast, called The Unmade Podcast, and on 11 November 2018, he launched his third podcast, The Numberphile Podcast, based on his mathematics-centered channel of the same name.",
     "Link": "https://en.wikipedia.org/wiki/Brady_Haran",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Brady_Haran_01_%28cropped%29.jpg"
-  },
-  "brennan_lee_mulligan": {
-    "Name": "Brennan Lee Mulligan",
-    "Emoji_ID": 1170181899034046494,
-    "Description": "Brennan Lee Mulligan (born January 4, 1988) is an American comedian, actor, writer, and gamemaster. He often works with Dropout (formerly CollegeHumor) as a writer, performer, and producer. He is the creator and regular gamemaster for Dropout's actual play series Dimension 20 as well as the dungeon master for the first four seasons of the creator-owned actual play podcast Worlds Beyond Number and the fourth campaign of the actual play web series Critical Role. He also wrote the superhero webcomic Strong Female Protagonist alongside artist Lee Knox Ostertag.",
-    "Link": "https://en.wikipedia.org/wiki/Brennan_Lee_Mulligan",
-    "Image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRu2hmqGaZGSLMMKTDwsMUmfyw2Q51Oukq3nDbUIYOSDUioWO4flM04hYsGbyC5JfJo8HQ2s-dxTOqXiTfmunNyQQl_Juw21pm2ZqfMFDg&s=10"
   },
   "brian_may": {
     "Name": "Brian May",
@@ -538,13 +489,6 @@
     "Link": "https://en.wikipedia.org/wiki/Carl_Gustav_Jacob_Jacobi",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Carl_Jacobi.jpg"
   },
-  "carl_sagan": {
-    "Name": "Carl Sagan",
-    "Emoji_ID": 558662670392492062,
-    "Description": "Carl Edward Sagan (; SAY-gən; November 9, 1934 – December 20, 1996) was an American astronomer, planetary scientist and science communicator. His best known scientific contribution is his research on the possibility of extraterrestrial life, including experimental demonstration of the production of amino acids from basic chemicals by exposure to light. He assembled the first physical messages sent into space, the Pioneer plaque and the Voyager Golden Record, which are universal messages that could potentially be understood by any extraterrestrial intelligence that might find them. ",
-    "Link": "https://en.wikipedia.org/wiki/Carl_Sagan",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Astronomer_Carl_Sagan_in_1987.jpg"
-  },
   "carlos_menem": {
     "Name": "Carlos Menem",
     "Emoji_ID": 811238312030765066,
@@ -565,13 +509,6 @@
     "Description": "Ivan Simon Cary Elwes ( EL-wiss; born 26 October 1962) is an English actor. He starred as Westley in The Princess Bride (1987), and also had lead roles in films such as Robin Hood: Men in Tights (1993) and the Saw series. The accolades he has received include nominations for a Screen Actors Guild Award and two Satellite Awards. Elwes's other performances in films include Glory (1989); Days of Thunder (1990); Hot Shots! (1991); Bram Stoker's Dracula (1992); Twister (1996); Kiss the Girls (1997); Liar Liar (1997); Ella Enchanted (2004); No Strings Attached (2011); BlackBerry and Mission: Impossible – Dead Reckoning Part One (both 2023); and Mission: Impossible - The Final Reckoning (2025).",
     "Link": "https://en.wikipedia.org/wiki/Cary_Elwes",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Cary_Elwes_Photo_Op_GalaxyCon_Richmond_2025_%28cropped%29.jpg/960px-Cary_Elwes_Photo_Op_GalaxyCon_Richmond_2025_%28cropped%29.jpg"
-  },
-  "catherine_the_great": {
-    "Name": "Catherine the Great",
-    "Emoji_ID": 558662670258143247,
-    "Description": "Catherine II (born Princess Sophia Augusta Frederica of Anhalt-Zerbst; 2 May 1729 – 17 November 1796), commonly known as Catherine the Great, was the reigning Empress of Russia from 1762 to 1796. She came to power after a coup d'etat against her husband, Peter III. Her long reign helped Russia thrive under a golden age during the Enlightenment. This renaissance led to the founding of many new cities, universities, and theatres, along with large-scale immigration from the rest of Europe and the recognition of Russia as one of the great powers of Europe.",
-    "Link": "https://en.wikipedia.org/wiki/Catherine_the_Great",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Catherine_II_after_Roslin%2C_Rokotov_%281780s%2C_Kunsthistorisches_Museum%29.jpg/960px-Catherine_II_after_Roslin%2C_Rokotov_%281780s%2C_Kunsthistorisches_Museum%29.jpg"
   },
   "charlemagne": {
     "Name": "Charlemagne",
@@ -685,13 +622,6 @@
     "Link": "https://en.wikipedia.org/wiki/Chris_Pratt",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bf/Chris_Pratt_Jurassic_World_Fallen_Kingdom_Japan_Premiere_Red_Carpet_%283x4_cropped%29.jpg/500px-Chris_Pratt_Jurassic_World_Fallen_Kingdom_Japan_Premiere_Red_Carpet_%283x4_cropped%29.jpg"
   },
-  "chris_sarandon": {
-    "Name": "Chris Sarandon",
-    "Emoji_ID": 1170181915450544168,
-    "Description": "Christopher Sarandon ( sə-RAN-dən; born July 24, 1942) is an American actor. He is well known for playing Jerry Dandrige in Fright Night (1985), Prince Humperdinck in The Princess Bride (1987), Detective Mike Norris in Child's Play (1988), and Jack Skellington's speaking voice in The Nightmare Before Christmas (1993). He was nominated for the Academy Award for Best Supporting Actor for his performance as Leon Shermer in Dog Day Afternoon (1975).",
-    "Link": "https://en.wikipedia.org/wiki/Chris_Sarandon",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/Chris_Sarandon_Photo_Op_Animate%21_Columbus_2025.jpg/960px-Chris_Sarandon_Photo_Op_Animate%21_Columbus_2025.jpg"
-  },
   "chris_wallace": {
     "Name": "Chris Wallace",
     "Emoji_ID": 773722159419097128,
@@ -741,13 +671,6 @@
     "Link": "https://en.wikipedia.org/wiki/Christopher_Lee",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Christopher_Lee_2009.jpg/500px-Christopher_Lee_2009.jpg"
   },
-  "chuck_norris": {
-    "Name": "Chuck Norris",
-    "Emoji_ID": 559078832917708840,
-    "Description": "Carlos Ray \"Chuck\" Norris (born March 10, 1940) is an American martial artist and actor. He is a black belt in Karate, Taekwondo, Tang Soo Do, Brazilian jiu jitsu, and judo. After serving in the United States Air Force, Norris won many martial arts championships and later founded his own discipline, Chun Kuk Do. Shortly after, in Hollywood, Norris trained celebrities in martial arts. Norris went on to appear in a minor role in The Wrecking Crew (1968). Friend and fellow martial artist Bruce Lee invited him to play one of the main villains in The Way of the Dragon (1972). While Norris continued acting, friend and student Steve McQueen suggested he take it seriously. Norris took the starring role in the action film Breaker! Breaker! (1977), which turned a profit. His second lead, Good Guys Wear Black (1978), became a hit, and he soon became a popular action film star.",
-    "Link": "https://en.wikipedia.org/wiki/Chuck_Norris",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Chuck_Norris_May_2015.jpg"
-  },
   "cleopatra": {
     "Name": "Cleopatra",
     "Emoji_ID": 559078833089937449,
@@ -761,13 +684,6 @@
     "Description": "Clinton Eastwood Jr. (born May 31, 1930) is an American actor, musician, and filmmaker. After achieving success in the Western TV series Rawhide, Eastwood rose to international fame with his role as the \"Man with No Name\" in Sergio Leone's Dollars Trilogy of spaghetti Westerns during the mid-1960s and as antihero cop Harry Callahan in the five Dirty Harry films throughout the 1970s and 1980s. These roles, among others, have made Eastwood an enduring cultural icon of masculinity. Elected in 1986, Eastwood served for two years as the mayor of Carmel-by-the-Sea, California.",
     "Link": "https://en.wikipedia.org/wiki/Clint_Eastwood",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Clint_Eastwood_visits_MCB_Camp_Pendleton_%281%29_%28cropped%29.jpg"
-  },
-  "clovis_i": {
-    "Name": "Clovis I",
-    "Emoji_ID": 559078832502603807,
-    "Description": "Clovis I (Latin: Chlodovechus; reconstructed Frankish: *Hlodowig; German: Chlodwig; c. 466 – 27 November 511) was the first Frankish king to unite the Franks, changing the form of leadership from a group of petty kings to rule by a single king, and ensuring that the kingship was passed down to his heirs. He is considered the founder of the Merovingian dynasty, which ruled the Frankish kingdom for the next two centuries. Clovis is an important figure in the history of France. According to Charles de Gaulle, he was \"the first king of what would become France.\"",
-    "Link": "https://en.wikipedia.org/wiki/Clovis_I",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/4/41/Saint_Remy_baptise_Clovis_d%C3%A9tail.jpg"
   },
   "clyde_chestnut_barrow": {
     "Name": "Clyde Chestnut Barrow",
@@ -853,13 +769,6 @@
     "Link": "https://en.wikipedia.org/wiki/Davy_Crockett",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Birth_stone_edited1.jpg"
   },
-  "diego_rivera": {
-    "Name": "Diego Rivera",
-    "Emoji_ID": 559078832192094208,
-    "Description": "Diego María de la Concepción Juan Nepomuceno Estanislao de la Rivera y Barrientos Acosta y Rodríguez (Spanish pronunciation: [ˈdjeɣo riˈβeɾa]; December 8, 1886 – November 24, 1957) was a Mexican painter. His large frescoes helped establish the mural movement in Mexican and international art.",
-    "Link": "https://en.wikipedia.org/wiki/Diego_Rivera",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/9/91/Amedeo_Modigliani_038.jpg"
-  },
   "donald_trump": {
     "Name": "Donald Trump",
     "Emoji_ID": 559078831584051216,
@@ -908,13 +817,6 @@
     "Description": "Dwight David \"Ike\" Eisenhower (born David Dwight Eisenhower; October 14, 1890 – March 28, 1969) was the 34th president of the United States, serving from 1953 to 1961. During World War II, he was Supreme Commander of the Allied Expeditionary Force in Europe and achieved the five-star rank as General of the Army. Eisenhower planned and supervised two of the most consequential military campaigns of World War II: Operation Torch in the North Africa campaign in 1942–1943 and the invasion of Normandy in 1944.",
     "Link": "https://en.wikipedia.org/wiki/Dwight_D._Eisenhower",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/f/f7/1951_Chung_Baik_Eisenhower.jpg"
-  },
-  "eddie_hall": {
-    "Name": "Eddie Hall",
-    "Emoji_ID": 783487284002816000,
-    "Description": "Eddie Hall (born 15 January 1988) is a British retired strongman competitor. He is best known for his former world record 500 kg (1,102 lb) deadlift and for winning 2017 World's Strongest Man competition. He has also won national competitions such as England's Strongest Man, Britain's Strongest Man, and UK's Strongest Man multiple times in the national circuit. ",
-    "Link": "https://en.wikipedia.org/wiki/Eddie_Hall",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/9/92/Eddie_Hall.jpg"
   },
   "edgar_allan_poe": {
     "Name": "Edgar Allan Poe",
@@ -1210,20 +1112,6 @@
     "Link": "https://en.wikipedia.org/wiki/Gabe_Newell",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/8/88/En-Gabe_Newell.ogg"
   },
-  "galileo_galilei": {
-    "Name": "Galileo Galilei",
-    "Emoji_ID": 559114112517275668,
-    "Description": "Galileo di Vincenzo Bonaiuti de' Galilei (15 February 1564 – 8 January 1642), commonly referred to as Galileo Galilei ( GAL-il-AY-oh GAL-il-AY, US also  GAL-il-EE-oh -⁠, Italian: [ɡaliˈlɛːo ɡaliˈlɛi]) or mononymously as Galileo, was an Italian astronomer, physicist, and engineer, sometimes described as a polymath. He was born in the city of Pisa, then part of the Duchy of Florence. Galileo has been called the father of observational astronomy, modern-era classical physics, the scientific method, and modern science.",
-    "Link": "https://en.wikipedia.org/wiki/Galileo_Galilei",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/3/31/A_nun%2C_traditionally_identified_as_Suor_Maria_Celeste%2C_daugh_Wellcome_L0031890.jpg"
-  },
-  "gary_gygax": {
-    "Name": "Gary Gygax",
-    "Emoji_ID": 1170213391785279488,
-    "Description": "Ernest Gary Gygax ( GHY-gaks; July 27, 1938 – March 4, 2008) was an American game designer and author best known for co-creating the pioneering tabletop role-playing game Dungeons & Dragons (D&D) with Dave Arneson.",
-    "Link": "https://en.wikipedia.org/wiki/Gary_Gygax",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Books-aj.svg_aj_ashton_01.png"
-  },
   "gaston_julia": {
     "Name": "Gaston Julia",
     "Emoji_ID": 559114112848625675,
@@ -1294,26 +1182,12 @@
     "Link": "https://en.wikipedia.org/wiki/George_R._R._Martin",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/5/54/GRRM_Ljubljana_%28cropped%29.jpg"
   },
-  "george_s._patton": {
-    "Name": "George S. Patton",
-    "Emoji_ID": 559114111808569395,
-    "Description": "George Smith Patton Jr. (11 November 1885 – 21 December 1945) was a general in the United States Army who commanded the Seventh Army in the Mediterranean Theater of World War II, then the Third Army in France and Germany after the Allied invasion of Normandy in June 1944.",
-    "Link": "https://en.wikipedia.org/wiki/George_S._Patton",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/9/90/%22Lt._Gen._George_S._Patton%2C_U.S._Third_Army_commander%2C_pins_the_Silver_Star_on_Private_Ernest_A._Jenkins_of_New_York_Cit_-_NARA_-_535724.jpg"
-  },
   "george_swinnerton_parker": {
     "Name": "George Swinnerton Parker",
     "Emoji_ID": 559703762240012298,
     "Description": "George Swinnerton Parker (December 12, 1866 – September 26, 1952) was an American game designer and businessman who founded Geo. S. Parker Co. and Parker Brothers.",
     "Link": "https://en.wikipedia.org/wiki/George_Swinnerton_Parker",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/George_s_parker_portrait0000002.jpg"
-  },
-  "george_w._bush": {
-    "Name": "George W. Bush",
-    "Emoji_ID": 783393429580415026,
-    "Description": "George Walker Bush (born July 6, 1946) is an American politician, businessman, and former U.S. Air Force officer who served as the 43rd president of the United States from 2001 to 2009. A member of the Republican Party and the eldest son of the 41st president, George H. W. Bush, he served as the 46th governor of Texas from 1995 to 2000.",
-    "Link": "https://en.wikipedia.org/wiki/George_W._Bush",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/20080618_Bush_Kempthorne_oil_exploration_speech.jpg"
   },
   "george_washington": {
     "Name": "George Washington",
@@ -1350,13 +1224,6 @@
     "Link": "https://en.wikipedia.org/wiki/Grant_Gustin",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Grant_Gustin_March_2014_%28cropped%29.jpg"
   },
-  "grant_kirkhope": {
-    "Name": "Grant Kirkhope",
-    "Emoji_ID": 559114112295239700,
-    "Description": "Grant Kirkhope (born 10 July 1962) is a Scottish composer and voice actor for video games and film. Some of his notable works include GoldenEye 007, Banjo-Kazooie, Donkey Kong 64, and Perfect Dark, among many others. He has won an Ivor Novello Award for Mario + Rabbids Sparks of Hope and a World Soundtrack Award for The King's Daughter, as well as being nominated for BAFTA, ASCAP, and IFMCA awards. He has also provided the voice for the character Donkey Kong in many of his game appearances.",
-    "Link": "https://en.wikipedia.org/wiki/Grant_Kirkhope",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/5/53/Grant_Kirkhope.png"
-  },
   "gregor_mendel": {
     "Name": "Gregor Mendel",
     "Emoji_ID": 1170402532015734955,
@@ -1384,13 +1251,6 @@
     "Description": "Howard Phillips Lovecraft (US: ; August 20, 1890 – March 15, 1937) was an American writer of weird, horror, fantasy, and science fiction. He is best known for his creation of the Cthulhu Mythos, but his legacy is also apparent in terms like \"Lovecraftian horror\" and an enduring fandom.",
     "Link": "https://en.wikipedia.org/wiki/H._P._Lovecraft",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/a/a8/August_Derleth_closeup.jpg"
-  },
-  "hammurabi": {
-    "Name": "Hammurabi",
-    "Emoji_ID": 559114112647561216,
-    "Description": "Hammurabi (; Old Babylonian Akkadian: 𒄩𒄠𒈬𒊏𒁉, romanized: Ḫammu-rāpi; Akkadian: [xammuˈraːpʰi]; c. 1810 – c. 1750 BC), also spelled Hammurapi, was the sixth Amorite king of the Old Babylonian Empire, reigning from c. 1792 to c. 1750 BC. He was preceded by his father, Sin-Muballit, who abdicated due to failing health. During his reign, he conquered the city-states of Larsa, Eshnunna, and Mari. He ousted Ishme-Dagan I, the king of Assyria, and forced his son Mut-Ashkur to pay tribute, bringing almost all of Mesopotamia under Babylonian rule.",
-    "Link": "https://en.wikipedia.org/wiki/Hammurabi",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Ak_gal-ukkin_%28detail%29.jpg"
   },
   "hannah_montana": {
     "Name": "Hannah Montana",
@@ -1427,26 +1287,12 @@
     "Link": "https://en.wikipedia.org/wiki/Harry_Houdini",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Gnome-mime-sound-openclipart.svg"
   },
-  "harry_s._truman": {
-    "Name": "Harry S. Truman",
-    "Emoji_ID": 783398954452254807,
-    "Description": "Harry S. Truman  (May 8, 1884 – December 26, 1972) was the 33rd president of the United States, serving from 1945 to 1953. As the 34th vice president in 1945, he assumed the presidency upon the death of Franklin D. Roosevelt that year. Subsequently, Truman implemented the Marshall Plan in the aftermath of World War II to rebuild the economy of Western Europe, and established both the Truman Doctrine and NATO to contain the expansion of Soviet communism. A member of the Democratic Party, he proposed numerous New Deal coalition liberal domestic reforms, but few were enacted by the conservative coalition that dominated the United States Congress.",
-    "Link": "https://en.wikipedia.org/wiki/Harry_S._Truman",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Bundesarchiv_Bild_183-29645-0001%2C_Potsdamer_Konferenz%2C_Stalin%2C_Truman%2C_Churchill.jpg"
-  },
   "harry_styles": {
     "Name": "Harry Styles",
     "Emoji_ID": 559114112643366912,
     "Description": "Harry Edward Styles (born 1 February 1994) is an English singer, songwriter, and actor. His showmanship, artistry, and flamboyant fashion have had a significant impact on popular culture.",
     "Link": "https://en.wikipedia.org/wiki/Harry_Styles",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/9/9b/180612_Harry_Styles_Live_On_Tour_in_Nashville.png"
-  },
-  "hayden_christensen": {
-    "Name": "Hayden Christensen",
-    "Emoji_ID": 559114112811008010,
-    "Description": "Hayden Christensen (born April 19, 1981) is a Canadian actor. He gained recognition for his portrayal of Anakin Skywalker / Darth Vader in the Star Wars media franchise. He first appeared in the prequel trilogy films, Star Wars: Episode II – Attack of the Clones (2002) and Star Wars: Episode III – Revenge of the Sith (2005), and later reprised his role in the Disney+ series Obi-Wan Kenobi (2022) and Ahsoka (2023).",
-    "Link": "https://en.wikipedia.org/wiki/Hayden_Christensen",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/4/49/BilsonChristensenNov06.jpg"
   },
   "heinrich_hertz": {
     "Name": "Heinrich Hertz",
@@ -1482,20 +1328,6 @@
     "Description": "Herman Melville (born Melvill; August 1, 1819 – September 28, 1891) was an American writer of the American Renaissance period. Among his best-known works are Moby-Dick (1851); Typee (1846), a romanticized account of his experiences in Polynesia; and Billy Budd, Sailor, a posthumously published novella. At the time of his death, Melville was not well known to the public, but 1919, the centennial of his birth, was the starting point of a Melville revival. Moby-Dick would eventually be considered one of the Great American Novels.",
     "Link": "https://en.wikipedia.org/wiki/Herman_Melville",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Allan_Melville_MET_DT11887.jpg"
-  },
-  "hg_wells": {
-    "Name": "HG Wells",
-    "Emoji_ID": 559114113372913677,
-    "Description": "Herbert George Wells (21 September 1866 – 13 August 1946) was an English writer, prolific in many genres. He wrote more than forty novels and dozens of short stories. His non-fiction output included works of social commentary, politics, history, popular science, satire, biography, and autobiography. Wells is most known today for his groundbreaking science fiction novels; he has sometimes been called the \"father of science fiction\", a title that has also been given to Jules Verne and Hugo Gernsback.",
-    "Link": "https://en.wikipedia.org/wiki/H._G._Wells",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Amazing_stories_quarterly_1928win.jpg"
-  },
-  "hideki_tojo": {
-    "Name": "Hideki Tojo",
-    "Emoji_ID": 559114113700200449,
-    "Description": "Hideki Tojo (東條 英機, Tōjō Hideki; pronounced [toːʑoː çideki] ; 30 December 1884 – 23 December 1948) was a Japanese general and politician who served as Prime Minister of Japan from 1941 to 1944 during the Second World War. His leadership was marked by widespread state violence and mass killings perpetrated in the name of Japanese nationalism.",
-    "Link": "https://en.wikipedia.org/wiki/Hideki_Tojo",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/8/81/Aankomst_van_eerste_minister_Tojo_op_Java.webm"
   },
   "hillary_clinton": {
     "Name": "Hillary Clinton",
@@ -1581,26 +1413,12 @@
     "Link": "https://en.wikipedia.org/wiki/J._Robert_Oppenheimer",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Edward_Teller_%281958%29-LLNL-restored.jpg"
   },
-  "j.k._simmons": {
-    "Name": "J.K. Simmons",
-    "Emoji_ID": 1170402536176488530,
-    "Description": "Jonathan Kimble Simmons (born January 9, 1955) is an American actor. Considered one of the most prolific and well-established character actors of his generation, he has amassed over 200 screen and stage credits since his 1986 debut.  He won the Academy Award for Best Supporting Actor for playing an abusive jazz instructor in Damien Chazelle's Whiplash (2014), and received a second nomination for portraying William Frawley in Aaron Sorkin's Being the Ricardos (2021). His other various accolades include a British Academy Film Award, a Golden Globe Award, and a Screen Actors Guild Award. ",
-    "Link": "https://en.wikipedia.org/wiki/J._K._Simmons",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/a/a5/JKSimmons07TIFF_%28cropped%29.jpg"
-  },
   "jabir_ibn_hayyan": {
     "Name": "Jabir ibn Hayyan",
     "Emoji_ID": 1170215569748918332,
     "Description": "Abū Mūsā Jābir ibn Ḥayyān (Arabic: أَبو موسى جابِر بِن حَيّان, variously called al-Ṣūfī, al-Azdī, al-Kūfī, or al-Ṭūsī), died c. 806−816, is the purported author of a large number of works in Arabic, often called the Jabirian corpus. The c. 215 treatises that survive today mainly deal with alchemy and chemistry, magic, and Shi'ite religious philosophy. However, the original scope of the corpus was vast, covering a wide range of topics ranging from cosmology, astronomy and astrology, over medicine, pharmacology, zoology and botany, to metaphysics, logic, and grammar.",
     "Link": "https://en.wikipedia.org/wiki/Jabir_ibn_Hayyan",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/0/07/HermesTrismegistusCaucHighRes.jpg"
-  },
-  "jack_black": {
-    "Name": "Jack Black",
-    "Emoji_ID": 559114112571932692,
-    "Description": "Thomas Jacob \"Jack\" Black (born August 28, 1969) is an American actor, comedian, and musician. He has played leading roles in family and comedy films, in addition to his voice work in animated features. His accolades include an Emmy Award, a Grammy Award, and nominations for two Critics' Choice Awards and three Golden Globe Awards. In 2018, he was awarded a star on the Hollywood Walk of Fame.",
-    "Link": "https://en.wikipedia.org/wiki/Jack_Black",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Awkwafina%2C_Jack_Black_%26_Karen_Gillan_in_2019.jpg"
   },
   "jack_churchill": {
     "Name": "Jack Churchill",
@@ -1643,13 +1461,6 @@
     "Description": "Fang Shilong   (born Chan Kong-sang; 7 April 1954), known professionally as Jackie Chan and Sing Lung, is a Hong Kong martial artist, actor and filmmaker, known for his slapstick, acrobatic fighting style, comic timing, and innovative stunts, which he typically performs himself. With a film career spanning more than sixty years, he is regarded as one of the most iconic and influential martial artists in the history of cinema.  Films in which he has appeared have grossed over $6 billion worldwide.",
     "Link": "https://en.wikipedia.org/wiki/Jackie_Chan",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/8/80/Asia_%28orthographic_projection%29.svg"
-  },
-  "jackie_robinson": {
-    "Name": "Jackie Robinson",
-    "Emoji_ID": 559114112643235840,
-    "Description": "Jack Roosevelt Robinson (January 31, 1919 – October 24, 1972) was an American professional baseball player who was the first African American to play in Major League Baseball (MLB) in the modern era. Robinson broke the color line when he started at first base for the Brooklyn Dodgers on April 15, 1947. The Dodgers signing Robinson heralded the end of racial segregation in professional baseball, which had relegated black players to the Negro leagues since the 1880s.",
-    "Link": "https://en.wikipedia.org/wiki/Jackie_Robinson",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/8/86/040213_FLOTUS_FilmWorkshop_HD.webm"
   },
   "jackson_pollock": {
     "Name": "Jackson Pollock",
@@ -1749,13 +1560,6 @@
     "Link": "https://en.wikipedia.org/wiki/Jeff_Bezos",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Blue_Origin_new_logo.svg"
   },
-  "jeff_goldblum": {
-    "Name": "Jeff Goldblum",
-    "Emoji_ID": 1170385406303412275,
-    "Description": "Jeffrey Lynn Goldblum ( GOHLD-bloom; born October 22, 1952) is an American actor and musician. He has starred in some of the highest-grossing films of all time, such as Jurassic Park (1993) and Independence Day (1996), as well as their sequels. ",
-    "Link": "https://en.wikipedia.org/wiki/Jeff_Goldblum",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/5/56/JeffGoldblum07TIFF.jpg"
-  },
   "jeff_kaplan": {
     "Name": "Jeff Kaplan",
     "Emoji_ID": 559387934487216131,
@@ -1769,13 +1573,6 @@
     "Description": "Jens Peder Bergensten (born 18 May 1979), known professionally as Jeb, is a Swedish video game programmer and designer. He is best known as the lead designer of Minecraft, and is the chief creative officer of Mojang Studios. In 2013, he, along with Minecraft creator Markus \"Notch\" Persson, was named as one of Time's 100 most influential people in the world. As an employee of Mojang Studios, he had been co-developing Minecraft with Persson since 2010, became the lead designer in 2011, and assumed full control in 2014, when Persson left the company after its acquisition.",
     "Link": "https://en.wikipedia.org/wiki/Jens_Bergensten",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Jeb_at_PAX_Prime_2012_%28cropped%29.jpg"
-  },
-  "jerry_seinfeld": {
-    "Name": "Jerry Seinfeld",
-    "Emoji_ID": 559387932029616162,
-    "Description": "Jerome Allen Seinfeld ( SYNE-feld; born April 29, 1954) is an American stand-up comedian, actor, writer, filmmaker, and television producer specializing in observational comedy. Seinfeld gained stardom playing a fictionalized version of himself in the NBC sitcom Seinfeld (1989–1998), which he co-created and wrote with Larry David. Seinfeld earned a Golden Globe Award for Best Actor – Television Series Musical or Comedy in 1995. The show is one of the most acclaimed and popular sitcoms of all time. He has since created and produced the reality series The Marriage Ref (2010–2011), and created and hosted the web series Comedians in Cars Getting Coffee (2012–2019), the latter of which earned him three Webby Awards. He also co-produced, co-wrote, and starred in the DreamWorks animated film Bee Movie (2007) and the Netflix comedy Unfrosted (2024).",
-    "Link": "https://en.wikipedia.org/wiki/Jerry_Seinfeld",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Jerry_Seinfeld_%281997%29.jpg"
   },
   "jesse_owens": {
     "Name": "Jesse Owens",
@@ -1791,13 +1588,6 @@
     "Link": "https://en.wikipedia.org/wiki/Jim_Henson",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/En-Jim-Henson.ogg"
   },
-  "jim_jones": {
-    "Name": "Jim Jones",
-    "Emoji_ID": 1170402770306736138,
-    "Description": "James Warren Jones (May 13, 1931 – November 18, 1978) was an American cult leader, preacher, and mass murderer who founded and led the Peoples Temple between 1955 and 1978. Jones and the members of his inner circle planned and orchestrated a mass murder–suicide that resulted in the deaths of over 900 people including 304 children, which he described as \"revolutionary suicide\", a term coined by Huey P. Newton, in his remote jungle commune at Jonestown, Guyana on November 18, 1978, including the assassination of U.S. congressman Leo Ryan. Jonestown had a defining influence on society's perception of cults.",
-    "Link": "https://en.wikipedia.org/wiki/Jim_Jones",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/d/d7/Blue_pog.svg"
-  },
   "jim_webb": {
     "Name": "Jim Webb",
     "Emoji_ID": 559387931341619201,
@@ -1811,13 +1601,6 @@
     "Description": "James Thomas Fallon (born September 19, 1974) is an American comedian, television host, actor, singer, writer, and producer, best known for his work in television.",
     "Link": "https://en.wikipedia.org/wiki/Jimmy_Fallon",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Barack_Obama_on_Late_Night_With_Jimmy_Fallon_in_2012.jpg"
-  },
-  "joan_of_arc": {
-    "Name": "Joan of Arc",
-    "Emoji_ID": 559387931882553389,
-    "Description": "Joan of Arc (French: Jeanne d'Arc [ʒan daʁk] ; Middle French: Jehanne Darc [ʒəˈãnə ˈdark]; c. 1412 – 30 May 1431) is a patron saint of France, honored as a defender of the French nation for her role in the siege of Orléans and her insistence on the coronation of Charles VII of France during the Hundred Years' War. Claiming to be acting under divine guidance, she became a military leader who gained recognition as a savior of France.",
-    "Link": "https://en.wikipedia.org/wiki/Joan_of_Arc",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/046CupolaSPietro.jpg"
   },
   "joaquin_guzman": {
     "Name": "Joaquín 'El Chapo' Guzmán",
@@ -1839,13 +1622,6 @@
     "Description": "Anthony J. Russo (born February 3, 1970) and Joseph Vincent Russo (born July 18, 1971), collectively known as the Russo brothers (/ˈruːsoʊ/ ROO-soh), are American filmmakers. They are best known for directing four films in the Marvel Cinematic Universe (MCU): Captain America: The Winter Soldier (2014), Captain America: Civil War (2016), Avengers: Infinity War (2018), and Avengers: Endgame (2019). The pair are the third-highest-grossing directors of all time and their film Endgame grossed over $2.798 billion worldwide, briefly becoming the highest-grossing film of all time.",
     "Link": "https://en.wikipedia.org/wiki/Russo_brothers#/",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f1/Joe_Russo_%26_Anthony_Russo_by_Gage_Skidmore.jpg/2560px-Joe_Russo_%26_Anthony_Russo_by_Gage_Skidmore.jpg"
-  },
-  "johann_sebastian_bach": {
-    "Name": "Johann Sebastian Bach",
-    "Emoji_ID": 1170384742500290620,
-    "Description": "Johann Sebastian Bach (31 March [O.S. 21 March] 1685 – 28 July 1750) was a German composer and musician of the late Baroque period. He is known for his prolific output across a variety of instruments and forms, including the orchestral Brandenburg Concertos; solo instrumental works such as the cello suites and sonatas and partitas for solo violin; keyboard works such as the Goldberg Variations and The Well-Tempered Clavier; organ works such as the Schübler Chorales and the Toccata and Fugue in D minor; and choral works such as the St Matthew Passion and the Mass in B minor. He is known for his mastery of counterpoint, as heard in The Musical Offering and The Art of Fugue. Felix Mendelssohn precipitated the Bach Revival with a performance of the St. Matthew Passion in 1829. Ever since, Bach has been known as one of the greatest composers of classical music.",
-    "Link": "https://en.wikipedia.org/wiki/Johann_Sebastian_Bach",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/7/74/17b_Bach-Bild_von_%27Gebel%27%2C_vor_1798.jpg"
   },
   "johannes_kepler": {
     "Name": "Johannes Kepler",
@@ -1952,13 +1728,6 @@
     "Link": "https://en.wikipedia.org/wiki/John_Snow",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/All_Saints%2C_North_Street%2C_York_%284179098283%29.jpg"
   },
-  "john_tyler": {
-    "Name": "John Tyler",
-    "Emoji_ID": 783393429680816138,
-    "Description": "John Tyler (March 29, 1790 – January 18, 1862) was the tenth president of the United States, serving from 1841 to 1845, after briefly holding office as the tenth vice president in 1841. He was elected vice president on the 1840 Whig ticket with William Henry Harrison, succeeding to the presidency following Harrison's death 31 days after assuming office as president. Tyler was a stalwart supporter and advocate of states' rights, including regarding slavery, and he adopted nationalistic policies as president only when they did not infringe on the states' powers. His unexpected rise to the presidency posed a threat to the presidential ambitions of Senator Henry Clay and other Whig politicians and left Tyler estranged from both major political parties at the time: the Whigs and the Democrats.",
-    "Link": "https://en.wikipedia.org/wiki/John_Tyler",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/1/17/Balance%2C_by_David.svg"
-  },
   "john_wayne_gacy": {
     "Name": "John Wayne Gacy",
     "Emoji_ID": 1170402543852073122,
@@ -2000,20 +1769,6 @@
     "Description": "Joseph Vissarionovich Stalin (né Dzhugashvili; 18 December [O.S. 6 December] 1878 – 5 March 1953) was a Soviet revolutionary and politician who led the Soviet Union from 1924 until his death in 1953. He held office as general secretary of the Communist Party from 1922 to 1952 and as premier from 1941 until his death. Despite initially governing the country as part of a collective leadership, he eventually consolidated power to become a dictator by the 1930s. Stalin codified the party's official interpretation of Marxism as Marxism–Leninism, and his version of it is referred to as Stalinism.",
     "Link": "https://en.wikipedia.org/wiki/Joseph_Stalin",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Battle_of_Moscow.jpg"
-  },
-  "josh_brolin": {
-    "Name": "Josh Brolin",
-    "Emoji_ID": 559387931811381248,
-    "Description": "Josh James Brolin (; born February 12, 1968) is an American actor. A son of actor James Brolin, he gained fame in his youth for his role in the adventure film The Goonies (1985). After years of decline, Brolin had a resurgence with his starring role in the crime film No Country for Old Men (2007). Brolin received a nomination for the Academy Award for Best Supporting Actor for portraying Dan White in the biopic Milk (2008).",
-    "Link": "https://en.wikipedia.org/wiki/Josh_Brolin",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/1/16/Cast_from_the_film_Deadpool_2.jpg"
-  },
-  "jules_verne": {
-    "Name": "Jules Verne",
-    "Emoji_ID": 1170215597724926033,
-    "Description": "Jules Gabriel Verne (; French: [ʒyl ɡabʁijɛl vɛʁn]; 8 February 1828 – 24 March 1905) was a French novelist, poet, and playwright. ",
-    "Link": "https://en.wikipedia.org/wiki/Jules_Verne",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/1889_Verne_poster.jpg"
   },
   "julia_child": {
     "Name": "Julia Child",
@@ -2099,13 +1854,6 @@
     "Link": "https://en.wikipedia.org/wiki/Kim_Kardashian",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Blank_television_set.svg"
   },
-  "king_charles": {
-    "Name": "King Charles III",
-    "Emoji_ID": 559746912467681280,
-    "Description": "Charles III (Charles Philip Arthur George; born 14 November 1948) is King of the United Kingdom and 14 other Commonwealth realms since 8 September 2022.",
-    "Link": "https://en.wikipedia.org/wiki/Charles_III",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/2/22/1980_His_Royal_Highness_The_Prince_of_Wales_with_HM_Dalaya_visits_Amul_3.jpg"
-  },
   "king_leopold_ii": {
     "Name": "King Leopold II",
     "Emoji_ID": 1170384754693111919,
@@ -2119,13 +1867,6 @@
     "Description": "Louis XVI (Louis-Auguste; French: [lwi sɛːz]; 23 August 1754 – 21 January 1793) was the last king of France before the fall of the monarchy during the French Revolution. The son of Louis, Dauphin of France (son and heir apparent of King Louis XV), and Maria Josepha of Saxony, Louis became the new Dauphin when his father died in 1765. In 1770, he married Marie Antoinette. He became King of France and Navarre on his paternal grandfather's death on 10 May 1774, and reigned until the abolition of the monarchy on 21 September 1792. From 1791 onwards, he used the style of king of the French.",
     "Link": "https://en.wikipedia.org/wiki/Louis_XVI",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/9/9f/1_ecu_Louis_XVI_1-_1784_M.png"
-  },
-  "king_tutankhamun": {
-    "Name": "King Tutankhamun",
-    "Emoji_ID": 559387934445404190,
-    "Description": "Tutankhamun or Tutankhamen (Ancient Egyptian: twt-ꜥnḫ-jmn; c. 1341 BC – c. 1323 BC), was the thirteenth pharaoh of the Eighteenth Dynasty of ancient Egypt, who ruled c. 1332 – 1323 BC. Born Tutankhaten, he instituted the restoration of the traditional polytheistic form of ancient Egyptian religion, undoing a previous shift to the religion known as Atenism. Tutankhamun's reign is considered one of the greatest restoration periods in ancient Egyptian history, and his tomb door proclaims his dedication to illustrative constructions of the ancient Egyptian gods.",
-    "Link": "https://en.wikipedia.org/wiki/Tutankhamun",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/d/d5/09092019_%2825%29_-_T%C3%AAte_taill%C3%A9e_du_visage_de_Toutankh%C3%A2mon.jpg"
   },
   "kobe_bryant": {
     "Name": "Kobe Bryant",
@@ -2182,13 +1923,6 @@
     "Description": "Lev Davidovich Trotsky (né Bronstein; 7 November [O.S. 26 October] 1879 – 21 August 1940), better known as Leon Trotsky, was a Russian revolutionary, Soviet politician and political theorist. He was a key figure in the 1905 Revolution, October Revolution of 1917, Russian Civil War, and the establishment of the Soviet Union, from which he was exiled in 1929 before his assassination in 1940. Trotsky and Vladimir Lenin were widely considered the two most prominent figures in the Soviet state from 1917 until Lenin's death in 1924. Ideologically a Marxist and a Leninist, Trotsky's ideas and beliefs inspired a school of Marxism known as Trotskyism.",
     "Link": "https://en.wikipedia.org/wiki/Leon_Trotsky",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Coat_of_arms_of_the_Soviet_Union_%281956%E2%80%931991%29.svg"
-  },
-  "leonardo_da_vinci": {
-    "Name": "Leonardo da Vinci",
-    "Emoji_ID": 559387934801920000,
-    "Description": "Leonardo di ser Piero da Vinci (15 April 1452 – 2 May 1519) was an Italian polymath of the High Renaissance who was active as a painter, draughtsman, engineer, scientist, theorist, sculptor, and architect. While his fame initially rested on his achievements as a painter, he has also become known for his notebooks, in which he made drawings and notes on a variety of subjects, including anatomy, astronomy, botany, cartography, painting, and palaeontology. Leonardo is widely regarded as a genius who epitomised the Renaissance humanist ideal, and his collective works contributed to the development of European art to an extent rivalled only by that of his younger contemporary Michelangelo.",
-    "Link": "https://en.wikipedia.org/wiki/Leonardo_da_Vinci",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/d/d2/600-artist-palette.svg"
   },
   "leonardo_dicaprio": {
     "Name": "Leonardo DiCaprio",
@@ -2421,13 +2155,6 @@
     "Link": "https://en.wikipedia.org/wiki/Markiplier",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/0/01/Flag_of_California.svg"
   },
-  "markus_persson": {
-    "Name": "Markus Persson",
-    "Emoji_ID": 559703762315378688,
-    "Description": "Markus Alexej Persson (  PEER-sən, Swedish: [ˈmǎrːkɵs ˈpæ̌ːʂɔn] ; born 1 June 1979), known by the pseudonym Notch, is a Swedish video game programmer and designer. He is the creator of Minecraft, the best-selling video game in history. He founded the video game development company Mojang Studios in 2009.",
-    "Link": "https://en.wikipedia.org/wiki/Markus_Persson",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/4/4a/GDC_2016_awards_16-20_42_56-01-7D2_0739_%28cropped%29.jpg"
-  },
   "martin_luther": {
     "Name": "Martin Luther",
     "Emoji_ID": 559703762495864842,
@@ -2462,13 +2189,6 @@
     "Description": "Masahiro Sakurai (桜井 政博, Sakurai Masahiro; born August 3, 1970) is a Japanese video game director and game designer best known as the creator of the Kirby and Super Smash Bros. series. Apart from his work on those series, he also led the design of Meteos in 2005 and directed Kid Icarus: Uprising in 2012.",
     "Link": "https://en.wikipedia.org/wiki/Masahiro_Sakurai",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/d/da/Masahiro_Sakurai_2021.jpg"
-  },
-  "matilda_of_tuscany": {
-    "Name": "Matilda of Tuscany",
-    "Emoji_ID": 936378664138997770,
-    "Description": "Matilda of Tuscany (Italian: Matilde di Toscana; Latin: Matilda or Mathilda; c. 1046 – 24 July 1115), or Matilda of Canossa (Italian: Matilde di Canossa [maˈtilde di kaˈnɔssa]), also referred to as la Gran Contessa (\"the Great Countess\"), was a member of the House of Canossa (also known as the Attonids) in the second half of the eleventh century. Matilda was one of the most important governing figures of the Italian Middle Ages. She reigned in a time of constant battles, political intrigues, and excommunications by the Church.",
-    "Link": "https://en.wikipedia.org/wiki/Matilda_of_Tuscany",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/046CupolaSPietro.jpg"
   },
   "matpat": {
     "Name": "MatPat",
@@ -2687,20 +2407,6 @@
     "Link": "https://en.wikipedia.org/wiki/Nat_Turner",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/1831_Nat_Turner%27s_slave_rebellion_%28Library_of_Congress%29.jpg"
   },
-  "neil_armstrong": {
-    "Name": "Neil Armstrong",
-    "Emoji_ID": 559703762281955340,
-    "Description": "Neil Alden Armstrong (August 5, 1930 – August 25, 2012) was an American astronaut and aeronautical engineer who, as the commander of the 1969 Apollo 11 mission, became the first person to walk on the Moon. He was also a naval aviator, test pilot and university professor.",
-    "Link": "https://en.wikipedia.org/wiki/Neil_Armstrong",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/1/19/AP11_FINAL_APPROACH.ogv"
-  },
-  "neil_degrasse_tyson": {
-    "Name": "Neil deGrasse Tyson",
-    "Emoji_ID": 559703762277498891,
-    "Description": "Neil deGrasse Tyson (US:  də-GRASS or UK:  də-GRAHSS; born October 5, 1958) is an American astrophysicist, author, and science communicator. Tyson studied at Harvard University, the University of Texas at Austin, and Columbia University. From 1991 to 1994, he was a postdoctoral research associate at Princeton University. In 1994, he joined the Hayden Planetarium as a staff scientist and the Princeton faculty as a visiting research scientist and lecturer. In 1996, he became director of the planetarium and oversaw its $210 million reconstruction project, which was completed in 2000. Since 1996, he has been the director of the Hayden Planetarium at the Rose Center for Earth and Space in New York City. The center is part of the American Museum of Natural History, where Tyson founded the Department of Astrophysics in 1997 and has been a research associate in the department since 2003.",
-    "Link": "https://en.wikipedia.org/wiki/Neil_deGrasse_Tyson",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/0/0d/2010_Space_Conference_group_portrait.jpg"
-  },
   "nelson_mandela": {
     "Name": "Nelson Mandela",
     "Emoji_ID": 559703762202132485,
@@ -2883,13 +2589,6 @@
     "Link": "https://en.wikipedia.org/wiki/Pancho_Villa",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Billete_de_10_pesos_del_Estado_de_Chihuahua_de_1914_%28anverso%29.jpg"
   },
-  "pat_sajak": {
-    "Name": "Pat Sajak",
-    "Emoji_ID": 560096509106978826,
-    "Description": "Patrick Leonard Sajak ( SAY-jak; né Sajdak, born October 26, 1946) is a retired American game show host, television personality, and creative consultant. He is best known as the host of the television game show Wheel of Fortune, a position which he held from 1981 to 2024. Sajak also served as a consultant for the show, and hosted Celebrity Wheel of Fortune until 2025. For his work on Wheel, Sajak has received 19 nominations for the Daytime Emmy Award for Outstanding Game Show Host, winning thrice, and twice nominated for the Primetime Emmy Award for Outstanding Host for a Game Show, winning in 2024.  In 2019, he was recognized by Guinness World Records for having the longest-serving career as a game show host for the same show, surpassing previous record holder Bob Barker.",
-    "Link": "https://en.wikipedia.org/wiki/Pat_Sajak",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/0/06/National_Memorial_Day_Parade%2C_Grand_Marshall%2C_Pat_Sajak%2C_Mon_30_May_2011_%2811%29.jpg"
-  },
   "paul_dirac": {
     "Name": "Paul Dirac",
     "Emoji_ID": 559703763028541440,
@@ -2924,13 +2623,6 @@
     "Description": "Peter Michael Davidson (born November 16, 1993) is an American comedian, actor, and writer. He began his career in the early 2010s with minor guest roles on Brooklyn Nine-Nine, Friends of the People, Guy Code, and Wild 'n Out before being hired as a cast member on the NBC late-night sketch comedy series Saturday Night Live  which he starred in for eight seasons from 2014 to 2022.",
     "Link": "https://en.wikipedia.org/wiki/Pete_Davidson",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Pete_Davidson_201802.png"
-  },
-  "peter_higgs": {
-    "Name": "Peter Higgs",
-    "Emoji_ID": 559703763107971084,
-    "Description": "Peter Ware Higgs (29 May 1929 – 8 April 2024) was a British theoretical physicist, professor at the University of Edinburgh, and Nobel laureate in Physics for his work on the mass of subatomic particles.",
-    "Link": "https://en.wikipedia.org/wiki/Peter_Higgs",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/7/75/Nobel_Prize_24_2013_%28cropped%29.jpg"
   },
   "peter_i": {
     "Name": "Peter the Great",
@@ -3121,26 +2813,12 @@
     "Link": "https://en.wikipedia.org/wiki/Rick_Astley",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Glasto2023_%28149_of_468%29_%2853009108914%29_%28cropped%29.jpg"
   },
-  "ringo_starr": {
-    "Name": "Ringo Starr",
-    "Emoji_ID": 1170481477448896563,
-    "Description": "Sir Richard Starkey (born 7 July 1940), known as Ringo Starr, is an English musician and actor who achieved international fame as the drummer for the Beatles. Starr occasionally sang lead vocals with the group, usually for one song on each album, including \"Yellow Submarine\" and \"With a Little Help from My Friends\". He also wrote and sang the Beatles songs \"Don't Pass Me By\" and \"Octopus's Garden\", and is credited as a co-writer of four others. Out of the classic lineup of the Beatles, and as of 2026, Starr is the longest-living member of the band.",
-    "Link": "https://en.wikipedia.org/wiki/Ringo_Starr",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/e/eb/2004_-_ringo_thankspage_thumb.jpg"
-  },
   "robbie_coltrane": {
     "Name": "Robbie Coltrane",
     "Emoji_ID": 1170404346240966717,
     "Description": "Anthony Robert McMillan (30 March 1950 – 14 October 2022), known professionally as Robbie Coltrane, was a Scottish actor. He is best known for his role as Rubeus Hagrid in the Harry Potter film series (2001–2011), for which he gained worldwide recognition, and as Fitz in Cracker (1993–1996, 2006). ",
     "Link": "https://en.wikipedia.org/wiki/Robbie_Coltrane",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Robbie_Coltrane_%28actor%2C_comedian%2C_born_1950%29.jpg"
-  },
-  "robert_downey_jr.": {
-    "Name": "Robert Downey Jr.",
-    "Emoji_ID": 936422404933173269,
-    "Description": "Robert John Downey Jr. (born April 4, 1965) is an American actor. Known for portraying charismatic and intelligent characters over a diverse range of films, he was the highest-paid actor in Hollywood annually from 2013 to 2015. His films as a leading actor have grossed over $14.3 billion worldwide, making him one of the highest-grossing actors of all time. Downey's accolades include an Academy Award, a Daytime Emmy Award, three Golden Globe Awards, and two BAFTA Awards.",
-    "Link": "https://en.wikipedia.org/wiki/Robert_Downey_Jr.",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Actor_Robert_Downey_Jr._photographed_by_the_California_Department_of_Corrections.jpg"
   },
   "robert_e._lee": {
     "Name": "Robert E. Lee",
@@ -3183,13 +2861,6 @@
     "Description": "Ronald Wilson Reagan (February 6, 1911 – June 5, 2004) was an American politician and actor who served as the 40th president of the United States from 1981 to 1989. A member of the Republican Party, he became an important figure in the American conservative movement. The period encompassing his presidency is known as the Reagan era.",
     "Link": "https://en.wikipedia.org/wiki/Ronald_Reagan",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/d/d9/1976_Republican_National_Convention.jpg"
-  },
-  "rosa_parks": {
-    "Name": "Rosa Parks",
-    "Emoji_ID": 559746912366886912,
-    "Description": "Rosa Louise McCauley Parks (February 4, 1913 – October 24, 2005) was an American civil rights activist. She is best known for her 1955 refusal to move from her seat on a bus in Montgomery, Alabama, in defiance of Jim Crow racial segregation laws, which sparked the Montgomery bus boycott. She is sometimes known as the \"mother of the civil rights movement\".",
-    "Link": "https://en.wikipedia.org/wiki/Rosa_Parks",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/4/45/Barack_Obama_in_the_Rosa_Parks_bus.jpg"
   },
   "rosalind_pitt-rivers": {
     "Name": "Rosalind Pitt-Rivers",
@@ -3387,13 +3058,6 @@
     "Link": "https://en.wikipedia.org/wiki/Socrates",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Alcibades_being_taught_by_Socrates%2C_Fran%C3%A7ois-Andr%C3%A9_Vincent.jpg"
   },
-  "srinivasa_ramanujan": {
-    "Name": "Srinivasa Ramanujan",
-    "Emoji_ID": 559746912186531861,
-    "Description": "Srinivasa Ramanujan Iyengar",
-    "Link": "https://en.wikipedia.org/wiki/Srinivasa_Ramanujan",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Erode%2C_18_Alahiri_Str_-_Ramanujan_birth_place.jpg"
-  },
   "stan_lee": {
     "Name": "Stan Lee",
     "Emoji_ID": 559746912379731969,
@@ -3450,13 +3114,6 @@
     "Link": "https://en.wikipedia.org/wiki/Stephen_King",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Books-aj.svg_aj_ashton_01.png"
   },
-  "steve_irwin": {
-    "Name": "Steve Irwin",
-    "Emoji_ID": 1170481478719778817,
-    "Description": "Stephen Robert Irwin (22 February 1962 – 4 September 2006) was an Australian zookeeper, conservationist, television personality, wildlife educator, and environmentalist. Nicknamed the \"Crocodile Hunter\", he is regarded as an iconic figure in Australian pop culture and as one of the greatest conservationists of all time.",
-    "Link": "https://en.wikipedia.org/wiki/Steve_Irwin",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Blank_television_set.svg"
-  },
   "steve_jobs": {
     "Name": "Steve Jobs",
     "Emoji_ID": 559746912555761666,
@@ -3477,13 +3134,6 @@
     "Description": "Steven Allan Spielberg  (; born December 18, 1946) is an American filmmaker. A major figure of the New Hollywood era and pioneer of the modern blockbuster, Spielberg is widely regarded as one of the greatest and most influential filmmakers in the history of cinema and is the highest-grossing film director of all time. Among other accolades, he has received three Academy Awards, four Golden Globe Awards and three BAFTA Awards, as well as the AFI Life Achievement Award in 1995, an honorary knighthood in 2001, the Kennedy Center Honor in 2006, the Cecil B. DeMille Award in 2009, the Presidential Medal of Freedom in 2015, and the National Medal of Arts in 2023. According to Forbes, he is the wealthiest celebrity.",
     "Link": "https://en.wikipedia.org/wiki/Steven_Spielberg",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/2006_Summit_Hosts_Steven_Spielberg_and_George_Lucas_welcome_the_Academy_delegates_and_members_to_the_International_Achievement_Summit_in_Los_Angeles.jpg"
-  },
-  "stevie_wonder": {
-    "Name": "Stevie Wonder",
-    "Emoji_ID": 1170404409415581696,
-    "Description": "Stevland Hardaway Morris ( STEEV-lənd; né Judkins; born May 13, 1950), known professionally as Stevie Wonder, is an American singer-songwriter, musician, and record producer. He is widely regarded as one of the most influential musicians of the 20th century, and is credited as a pioneer and influence by musicians across a range of genres that include R&B, pop, soul, gospel, funk, and jazz. A virtual one-man band during much of his peak years, Wonder's use of synthesizers and other electronic musical instruments in the 1970s reshaped the conventions of contemporary R&B. He also helped drive such genres into the album era, crafting his LPs as cohesive and consistent, in addition to socially conscious statements with complex compositions.",
-    "Link": "https://en.wikipedia.org/wiki/Stevie_Wonder",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Audio-input-microphone.png"
   },
   "stone_cold_steve_austin": {
     "Name": "Stone Cold Steve Austin",
@@ -3547,27 +3197,6 @@
     "Description": "Thales of Miletus ( THAY-leez; Ancient Greek: Θαλῆς; c. 626/623  – c. 548/545 BC) was an Ancient Greek pre-Socratic philosopher from Miletus in Ionia, Asia Minor. Thales was one of the Seven Sages, founding figures of Ancient Greece.",
     "Link": "https://en.wikipedia.org/wiki/Thales_of_Miletus",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Canova_-_Urania%2C_the_Muse_of_Astronomy_Reveals_to_Thales_the_Secrets_of_the_Skies%2C_1798-1799_%28crop%29.jpg"
-  },
-  "the_undertaker": {
-    "Name": "The Undertaker",
-    "Emoji_ID": 1170466521814945863,
-    "Description": "Mark William Calaway (born March 24, 1965), better known by his ring name the Undertaker, is an American retired professional wrestler. He is signed to WWE, where he is a brand ambassador and a writer for its sister promotion Lucha Libre AAA Worldwide (AAA). Widely regarded as one of the greatest professional wrestlers of all time, Calaway spent the vast majority of his career wrestling for WWE and in 2022 was inducted into the WWE Hall of Fame.",
-    "Link": "https://en.wikipedia.org/wiki/The_Undertaker",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Biker_Taker.jpg"
-  },
-  "the_wizard_of_new_zealand": {
-    "Name": "The Wizard of New Zealand",
-    "Emoji_ID": 1170404431636987956,
-    "Description": "The Wizard of New Zealand  (born Ian Brackenbury Channell; 4 December 1932) is a British-born New Zealand educator, comedian, illusionist, and politician. He is also known by his shorter name, The Wizard.",
-    "Link": "https://en.wikipedia.org/wiki/The_Wizard_of_New_Zealand",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Christchurchwizard.jpg"
-  },
-  "theodore_roosevelt": {
-    "Name": "Theodore Roosevelt",
-    "Emoji_ID": 559786993437900810,
-    "Description": "Theodore Roosevelt Jr. (October 27, 1858 – January 6, 1919), also known as Teddy or T. R., was the 26th president of the United States, serving from 1901 to 1909. Roosevelt previously was involved in New York politics, including serving as the state's 33rd governor for two years. He served as the 25th vice president under President William McKinley for six months in 1901, assuming the presidency after McKinley's assassination. As president, Roosevelt emerged as a leader of the Republican Party and became a driving force for anti-trust and Progressive Era policies.",
-    "Link": "https://en.wikipedia.org/wiki/Theodore_Roosevelt",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/6/68/1905_cartoon_Theodore_Roosevelt_first_and_war_first_in_peace.jpg"
   },
   "thom_tillis": {
     "Name": "Thom Tillis",
@@ -3639,20 +3268,6 @@
     "Link": "https://en.wikipedia.org/wiki/Tom_Holland",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Britoutside.jpg"
   },
-  "tom_scott": {
-    "Name": "Tom Scott",
-    "Emoji_ID": 936378665208524881,
-    "Description": "Thomas Scott (born 1984 or 1985) is an English YouTuber, web developer, and presenter. On his self-titled YouTube channel, Scott creates educational videos across a range of topics including history, geography, linguistics, science, and technology. As of July 2025, his five YouTube channels have collectively gained over 8 million subscribers and 1.98 billion views.",
-    "Link": "https://en.wikipedia.org/wiki/Tom_Scott_(YouTuber)",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a9/Tom_Scott_avatar_by_Matt_Gray_%28cropped%29_3.jpg/451px-Tom_Scott_avatar_by_Matt_Gray_%28cropped%29_3.jpg"
-  },
-  "tony_hawk": {
-    "Name": "Tony Hawk",
-    "Emoji_ID": 1170481550660476958,
-    "Description": "Anthony Frank Hawk (born May 12, 1968), nicknamed Birdman, is an American professional skateboarder, entrepreneur, and the owner of the skateboard company Birdhouse. A pioneer of modern vertical skateboarding, Hawk completed the first documented \"900\" skateboarding trick in 1999. He also licensed a skateboarding video game series named after him, published by Activision that same year. Hawk, who retired from competing professionally in 2003, is widely regarded as one of the greatest and most influential skateboarders of all time.",
-    "Link": "https://en.wikipedia.org/wiki/Tony_Hawk",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/9/97/BDO_Vert_Skate_Jam_%40_McCallum_Park_%285_2_2012%29_%286971314297%29.jpg"
-  },
   "toussaint_louverture": {
     "Name": "Toussaint Louverture",
     "Emoji_ID": 1170481932765769748,
@@ -3680,20 +3295,6 @@
     "Description": "Ulysses S. Grant (born Hiram Ulysses Grant; April 27, 1822 – July 23, 1885) was the 18th president of the United States, serving from 1869 to 1877. He previously led the Union Army to victory in the American Civil War in 1865 as commanding general.",
     "Link": "https://en.wikipedia.org/wiki/Ulysses_S._Grant",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/d/db/%22Battle_of_Fort_Donelson.%22.jpg"
-  },
-  "usain_bolt": {
-    "Name": "Usain Bolt",
-    "Emoji_ID": 559786992360095744,
-    "Description": "Usain St. Leo Bolt ( YOO-sayn; born 21 August 1986) is a Jamaican retired sprinter who is widely regarded as the greatest sprinter of all time. He is an eight-time Olympic gold medalist and the world record holder in the 100 metres, 200 metres, and 4 × 100 metres relay.",
-    "Link": "https://en.wikipedia.org/wiki/Usain_Bolt",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/f/f1/100_m_final_Berlin_2009.JPG"
-  },
-  "vasco_da_gama": {
-    "Name": "Vasco da Gama",
-    "Emoji_ID": 559786992179609623,
-    "Description": "Vasco da Gama ( VAS-koo də GA(H)M-ə, European Portuguese: [ˈvaʃku ðɐ ˈɣɐmɐ]; c. 1460s – 24 December 1524) was a Portuguese mariner, explorer and nobleman. His discovery of the first direct maritime route between Europe and India via the Cape of Good Hope and across the Indian Ocean from Malindi in Kenya to Kozhikode was to open up European exploration of, and commerce with, India, and is considered a landmark event and a turning point in World history.",
-    "Link": "https://en.wikipedia.org/wiki/Vasco_da_Gama",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/7/70/33630-Lisbon_%2836358426111%29.jpg"
   },
   "vince_mcmahon": {
     "Name": "Vince McMahon",
@@ -3736,13 +3337,6 @@
     "Description": "Volodymyr Oleksandrovych Zelenskyy (born 25 January 1978) is a Ukrainian politician and former entertainer who has served as the sixth president of Ukraine since 2019. He took office five years after the start of the Russo-Ukrainian War with Russia's annexation of Crimea and invasion of the Donbas, and has continued to serve during the full-scale Russian invasion of Ukraine, which has been ongoing since February 2022.",
     "Link": "https://en.wikipedia.org/wiki/Volodymyr_Zelenskyy",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Autograph-VolodymyrZelensky.svg"
-  },
-  "voltaire": {
-    "Name": "Voltaire",
-    "Emoji_ID": 559786992234397718,
-    "Description": "François-Marie Arouet (French: [fʁɑ̃swa maʁi aʁwɛ]; 21 November 1694 – 30 May 1778), known by his pen name Voltaire (, US also ; French: [vɔltɛːʁ]), was a French Enlightenment writer, philosopher (philosophe), satirist, and historian. Famous for his wit and his criticism of Christianity (especially of the Catholic Church) and of slavery, Voltaire was an advocate of freedom of speech, freedom of religion, and separation of church and state.",
-    "Link": "https://en.wikipedia.org/wiki/Voltaire",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/6/60/Bastille_1715.jpg"
   },
   "wallace_shawn": {
     "Name": "Wallace Shawn",
@@ -3821,13 +3415,6 @@
     "Link": "https://en.wikipedia.org/wiki/William_Howard_Taft",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/f/f9/1908RepublicanPoster.png"
   },
-  "william_mckinley": {
-    "Name": "William McKinley",
-    "Emoji_ID": 783393430046507020,
-    "Description": "William McKinley (January 29, 1843 – September 14, 1901) was the 25th president of the United States, serving from 1897 until his assassination in 1901. A member of the Republican Party, he led a realignment that made Republicans largely dominant in the industrial states and nationwide for decades. McKinley successfully led the U.S. in the Spanish–American War and oversaw a period of American expansionism, with the annexations of Hawaii, Puerto Rico, Guam, the Philippines, and American Samoa.",
-    "Link": "https://en.wikipedia.org/wiki/William_McKinley",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/%28Untitled%29_-_DPLA_-_12610d761dd44e93dc6fc18aa9d4c13a.jpg"
-  },
   "william_shakespeare": {
     "Name": "William Shakespeare",
     "Emoji_ID": 559786992729063458,
@@ -3869,13 +3456,6 @@
     "Description": "Woodie Claude Flowers (November 18, 1943 – October 11, 2019) was an American professor of mechanical engineering at the Massachusetts Institute of Technology. His specialty areas were engineering design and product development; he held the Pappalardo Professorship and was a MacVicar Faculty Fellow.",
     "Link": "https://en.wikipedia.org/wiki/Woodie_Flowers",
     "Image": "https://upload.wikimedia.org/wikipedia/commons/8/80/FIRST_Overdrive_team100_large.jpg"
-  },
-  "woodrow_wilson": {
-    "Name": "Woodrow Wilson",
-    "Emoji_ID": 559786993048092673,
-    "Description": "Thomas Woodrow Wilson (December 28, 1856 – February 3, 1924) was the 28th president of the United States, serving from 1913 to 1921. He was the only Democrat to serve as president during the Progressive Era, when Republicans dominated the presidency and legislative branches. As president, Wilson made significant economic reforms and led the United States through World War I. He was the leading architect of the League of Nations, and his stance on foreign policy came to be known as Wilsonianism.",
-    "Link": "https://en.wikipedia.org/wiki/Woodrow_Wilson",
-    "Image": "https://upload.wikimedia.org/wikipedia/commons/5/5a/Big_four.jpg"
   },
   "xqc": {
     "Name": "xQc",
