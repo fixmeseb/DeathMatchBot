@@ -1,0 +1,58 @@
+{
+    "aidan": {
+        "Name": "Aidan Stubbs",
+        "Emoji_ID": 1466819215611924685,
+        "Description": "",
+        "Link": "https://www.linkedin.com/in/aidan-stubbs-8606b7290/",
+        "Image": "https://media.licdn.com/dms/image/v2/D4E03AQEVwoolqDo7nw/profile-displayphoto-scale_400_400/B4EZgfQuNpHoAk-/0/1752871134614?e=1771459200&v=beta&t=iFZWeVbUbVQuZwqZJDe5iiAfYA9X2G42HwayB4z9J9A"
+    },
+    "ethan": {
+        "Name": "Ethan Chou",
+        "Emoji_ID": 1350170008462032927,
+        "Description": "",
+        "Link": "https://cdr.lib.unc.edu/downloads/z316qg21c?locale=en",
+        "Image": "https://media.discordapp.net/attachments/689991758821589155/1466817216027558175/image.png?ex=697e1f7c&is=697ccdfc&hm=9f97645d36b3021f0033ece002656d5e56bfaa6a5134cbbe2790fe2b370bf54d&=&format=webp&quality=lossless&width=522&height=567"
+    },
+    "harper": {
+        "Name": "Harper Callahan",
+        "Emoji_ID": 1466819508651036797,
+        "Description": "",
+        "Link": "https://www.linkedin.com/in/harper-callahan-685b53262/",
+        "Image": "https://media.discordapp.net/attachments/689991758821589155/1466817732233269442/image.png?ex=697e1ff7&is=697cce77&hm=04548154477f70e5c9ef85e72abbf9af9cc24baca1228390add84fb3c898563b&=&format=webp&quality=lossless&width=295&height=266"
+    },
+    "harrison": {
+        "Name": "Harrison Truscott",
+        "Emoji_ID": 1466819381131739277,
+        "Description": "",
+        "Link": "https://www.linkedin.com/in/harrison-truscott-97a597196/",
+        "Image": "https://media.discordapp.net/attachments/689991758821589155/1466818036198674452/image.png?ex=697e203f&is=697ccebf&hm=b389c33a07ba9e288e5e38e2f36a4e5a61720116b20951a1af70ce74faf47dbf&=&format=webp&quality=lossless&width=257&height=244"
+    },
+    "niko": {
+        "Name": "Niko Rush",
+        "Emoji_ID": 1466819554779856977,
+        "Description": "",
+        "Link": "https://www.linkedin.com/in/niko-rush-1a70861ba/",
+        "Image": "https://media.discordapp.net/attachments/689991758821589155/1466817150579769506/image.png?ex=697e1f6c&is=697ccdec&hm=bcf49cb6c635fd65953b2710637417c615f0a3420512664165bd74185e875a3d&=&format=webp&quality=lossless&width=295&height=254"
+    },
+    "sebastian": {
+        "Name": "Sebastian Polge",
+        "Emoji_ID": 1466819322058903737,
+        "Description": "",
+        "Link": "https://www.linkedin.com/in/sebastian-polge/",
+        "Image": "https://media.discordapp.net/attachments/689991758821589155/1466818820906942474/image.png?ex=697e20fb&is=697ccf7b&hm=468379bd4d2b7275817abd4a5d56910a7eb725f22729f3fdfd125cc18a5f9560&=&format=webp&quality=lossless&width=423&height=376"
+    },
+    "will": {
+        "Name": "Will Solie",
+        "Emoji_ID": 1466819261824765992,
+        "Description": "",
+        "Link": "https://www.linkedin.com/in/william-solie/",
+        "Image": "https://media.discordapp.net/attachments/689991758821589155/1466818441213120584/image.png?ex=697e20a0&is=697ccf20&hm=b082dbf9ee9a50242ffa1ce44db8b3aa0719dbced1f347bf50041b0427cf839b&=&format=webp&quality=lossless&width=462&height=689"
+    },
+    "zach": {
+        "Name": "Zach Wiebe",
+        "Emoji_ID": 1466819160578199643,
+        "Description": "",
+        "Link": "https://www.linkedin.com/in/zach-wiebe/",
+        "Image": "https://media.discordapp.net/attachments/1352102520247287809/1370599940358803457/image.jpg?ex=697e1c6a&is=697ccaea&hm=2d80faa3d6b1a7591b6869d1acbedc777e6d527144bcdec9d7a53168ba3ffa92&=&format=webp&width=704&height=939"
+    }    
+}

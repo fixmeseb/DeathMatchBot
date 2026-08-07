@@ -121,7 +121,7 @@ def generateContest(contestants, bracket="people_dict.json"):
             adjectives, 
             "All", 
             weapons, 
-            "death_match")
+            "Death Match")
     else:
         print("Generating other contest!")
         with open("contests.json", "r", encoding='utf-8') as f:
