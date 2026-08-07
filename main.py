@@ -265,6 +265,7 @@ async def custom(interaction: discord.Interaction, bracket: str):
 
         validServers = {
             620964009247768586: [1466213635004301372, 1466212235897475194],
+            558662351906275328: [1466213635004301372, 1466212235897475194],
             889564564365127751: [1466213635004301372, 1466212235897475194],
             1173402242989166702: [1466213379051094183, 1466213354308894895]
         }
@@ -315,14 +316,21 @@ async def custom(interaction: discord.Interaction, bracket: str):
 async def on_ready():
     print(f'Logged in as {client.user}')
     print(f"Guild object: {discord.Object(620964009247768586)}")
-        
+    
+    with open("contests.json", "r", encoding='utf-8') as f:
+        data = json.load(f)
+    
+    for contest in data:
+        print(f"- {data[contest]["Name"]}")
     # Try syncing
     try:
-        synced = await tree.sync(guild=discord.Object(620964009247768586))
+        synced = await tree.sync()
         print(f"Synced {len(synced)} command(s)")
         for cmd in synced:
             print(f"  - {cmd.name}")
     except Exception as e:
         print(f"Error syncing: {e}")
+
+    
 
 client.run(TOKEN)
